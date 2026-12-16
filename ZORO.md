@@ -1,0 +1,1 @@
+ZORO is a local résumé FAQ assistant. Its answers are defined in zoro-source/facts.js. The original interface and résumé viewer are retained. It uses keyword matching and does not call a remote AI model. Run node zoro-source/build.cjs after editing the facts. Replace public/zoro/page0.png when updating the one-page résumé.

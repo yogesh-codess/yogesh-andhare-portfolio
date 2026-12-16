@@ -1,0 +1,11 @@
+YOGESH ANDHARE — PORTFOLIO
+
+1. Extract the ZIP.
+2. Double-click PREVIEW.bat (requires Node.js).
+3. Open http://127.0.0.1:4173 if it does not open automatically.
+
+To edit: open the folder in VS Code, edit src/config.ts, then run:
+  npm.cmd ci
+  npm.cmd run dev
+
+See README.md for more details and limitations.
