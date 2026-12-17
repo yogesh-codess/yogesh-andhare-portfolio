@@ -53,6 +53,23 @@ export const config = {
   ],
   "certifications": [
     {
+      "title": "GenAI Powered Data Analytics Job Simulation",
+      "issuer": "Tata · Forage",
+      "date": "17 Dec 2026",
+      "detail": "Job simulation certificate of completion",
+      "category": "Data & Analytics",
+      "description": "Completed practical tasks in exploratory data analysis and risk profiling, AI-assisted delinquency prediction, data storytelling for collections strategy, and designing an AI-driven collections strategy.",
+      "tags": [
+        "Generative AI",
+        "Exploratory Data Analysis",
+        "Risk Analytics",
+        "Predictive Modeling",
+        "Data Storytelling"
+      ],
+      "file": "certificates/tata-genai-data-analytics-forage.pdf",
+      "preview": "certificates/tata-genai-data-analytics-forage.webp"
+    },
+    {
       "title": "Machine Learning with Python – Level 1",
       "issuer": "IBM · Credly",
       "date": "27 Dec 2025",
