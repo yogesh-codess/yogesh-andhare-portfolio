@@ -106,6 +106,63 @@ export const config = {
         "Classification",
         "Model Evaluation"
       ]
+    },
+    {
+      "title": "Maharashtra State Certificate in Information Technology (MS-CIT)",
+      "issuer": "MSBTE & MKCL",
+      "date": "22 Sep 2021",
+      "detail": "Course completion · 66%",
+      "category": "IT & Vocational",
+      "description": "Passed the MS-CIT examination for foundational information technology skills.",
+      "tags": [
+        "Information Technology",
+        "Computer Literacy"
+      ],
+      "file": "certificates/ms-cit.webp",
+      "publicCopy": "Cropped scan · identifiers redacted"
+    },
+    {
+      "title": "Technovation 2023",
+      "issuer": "Prof. Ramkrishna More College",
+      "date": "15–16 Mar 2023",
+      "detail": "College competition participation",
+      "category": "Competitions & Awards",
+      "description": "Participated in the Technovation-2023 competition organized by the BCA (Science) Department.",
+      "tags": [
+        "College Event",
+        "Technical Participation"
+      ],
+      "file": "certificates/technovation-2023.webp",
+      "publicCopy": "Cropped scan"
+    },
+    {
+      "title": "Scifari 2.0 – BGMI",
+      "issuer": "MIT Arts, Commerce & Science College",
+      "date": "11–12 Sep 2023",
+      "detail": "Second place · Esports competition",
+      "category": "Competitions & Awards",
+      "description": "Secured second position in the BGMI competition at Scifari 2.0, under the Cyber Arc club.",
+      "tags": [
+        "Esports",
+        "Second Place"
+      ],
+      "file": "certificates/scifari-2023.webp",
+      "publicCopy": "Cropped scan"
+    },
+    {
+      "title": "Automotive Service Technician",
+      "issuer": "Skill India · ASDC",
+      "date": "16 Apr 2021",
+      "detail": "Assessment completed · NSQF Level 3",
+      "category": "IT & Vocational",
+      "description": "Successfully cleared the Automotive Service Technician assessment aligned with National Occupational Standards.",
+      "tags": [
+        "Vocational Training",
+        "Automotive Service",
+        "NSQF Level 3"
+      ],
+      "file": "certificates/automotive-service-technician.webp",
+      "publicCopy": "Cropped scan · identifiers redacted"
     }
   ],
   "skillGroups": {
