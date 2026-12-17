@@ -64,13 +64,15 @@ export const config = {
         "Machine Learning",
         "Model Evaluation"
       ],
-      "evidenceNote": "Badge earned; public verification link not published."
+      "file": "certificates/ibm-machine-learning-python.pdf",
+      "preview": "certificates/ibm-machine-learning-python.webp",
+      "verifyUrl": "https://www.credly.com/badges/83e24f3b-5efd-4d99-9872-c0718004e2f6"
     },
     {
       "title": "Data Science Job Simulation",
       "issuer": "British Airways · Forage",
       "date": "11 Dec 2026",
-      "detail": "Virtual job simulation completed",
+      "detail": "Job simulation certificate of completion",
       "category": "Data & Analytics",
       "description": "Completed the British Airways data science simulation, including lounge eligibility analysis and customer buying behaviour prediction.",
       "tags": [
@@ -78,7 +80,8 @@ export const config = {
         "Predictive Modeling",
         "Business Insights"
       ],
-      "evidenceNote": "Completion confirmed; certificate file not published."
+      "file": "certificates/british-airways-forage.pdf",
+      "preview": "certificates/british-airways-forage.webp"
     },
     {
       "title": "Data Science Internship Completion",
@@ -112,14 +115,16 @@ export const config = {
       "title": "Getting Started with Microsoft Excel",
       "issuer": "Coursera",
       "date": "27 Dec 2025",
-      "detail": "Certificate of completion",
+      "detail": "Project certificate",
       "category": "Data & Analytics",
-      "description": "Completed the introductory Microsoft Excel course and received confirmation that the course certificate was issued.",
+      "description": "Completed the introductory Microsoft Excel project authorized and offered through Coursera.",
       "tags": [
         "Microsoft Excel",
         "Spreadsheets"
       ],
-      "evidenceNote": "Certificate issued; public copy not yet published."
+      "file": "certificates/coursera-microsoft-excel.pdf",
+      "preview": "certificates/coursera-microsoft-excel.webp",
+      "verifyUrl": "https://coursera.org/verify/9IZNZMYWLV3H"
     },
     {
       "title": "Advanced SQL: Programming Constructs & Stored Functions",
