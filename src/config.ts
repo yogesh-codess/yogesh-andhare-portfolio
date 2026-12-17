@@ -86,7 +86,7 @@ export const config = {
     {
       "title": "Data Science Internship Completion",
       "issuer": "Cognifyz Technologies",
-      "date": "08 Mar 2026",
+      "date": "05 Mar 2026",
       "detail": "Internship completion certificate",
       "category": "Data & Analytics",
       "description": "Completed the Data Science internship at Cognifyz Technologies from February to March 2026.",
@@ -96,20 +96,8 @@ export const config = {
         "Data Analysis",
         "Power BI"
       ],
-      "file": "certificates/cognifyz-internship-completion.pdf"
-    },
-    {
-      "title": "Fundamentals of Machine Learning and Artificial Intelligence",
-      "issuer": "AWS · Coursera",
-      "date": "28 Dec 2025",
-      "detail": "Course completion",
-      "category": "Data & Analytics",
-      "description": "Completed the fundamentals course introducing machine learning and artificial intelligence.",
-      "tags": [
-        "Machine Learning",
-        "Artificial Intelligence"
-      ],
-      "evidenceNote": "Course completed; certificate issuance not confirmed."
+      "file": "certificates/cognifyz-internship-completion.pdf",
+      "preview": "certificates/cognifyz-internship-completion.webp"
     },
     {
       "title": "Getting Started with Microsoft Excel",
