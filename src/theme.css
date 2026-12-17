@@ -1,0 +1,119 @@
+/* Portfolio palette — Midnight Obsidian */
+:root {
+  color-scheme: dark;
+  --backgroundColor: #0B0A14;
+  --surfaceColor: #161426;
+  --borderColor: #2A2642;
+  --accentColor: #8B5CF6;
+  --cyanColor: #22D3EE;
+  --primaryText: #F8FAFC;
+  --mutedText: #A1A1AA;
+  --accentText: color-mix(in srgb, var(--accentColor) 78%, var(--primaryText));
+  color: var(--primaryText);
+  background: var(--backgroundColor);
+}
+html, body, #root, .main-body, .myworks-page { background: var(--backgroundColor); color: var(--primaryText); }
+.portfolio {
+  --lilac: var(--accentColor);
+  --ice: var(--cyanColor);
+  color: var(--primaryText);
+  background: var(--backgroundColor);
+}
+.portfolio .topbar, .header, .header::before {
+  background: var(--backgroundColor);
+  border-color: var(--borderColor);
+}
+.portfolio .brand span, .portfolio .tag { color: var(--accentText); }
+.portfolio .tag, .portfolio .terminal .tag, .portfolio .runs span { color: var(--cyanColor); }
+.portfolio .topbar a:hover, .portfolio .studio a:not(.desk):not(.pill):hover { color: var(--accentText); }
+.portfolio .studio em, .portfolio .hero h2, .portfolio .repo,
+.portfolio .work-heading h2 > span, .profile-details h2 span,
+.myworks-page .myworks-header h1 span { color: var(--accentColor); }
+.portfolio .studio p, .portfolio .brief p, .work-heading p,
+.portfolio .work-info p, .portfolio .featured-project .work-info p,
+.portfolio .project-image-label, .portfolio .work-tools, .see-all-works p,
+.profile-details .profile-grid p, .profile-details .certificate-body p,
+.profile-details .certification-intro, .profile-details .certificate-count,
+.profile-details .certificate-meta time, .experience-record-dates,
+.profile-details .experience-record-description, .myworks-page .myworks-header p,
+.myworks-page .myworks-card-description, .myworks-page .myworks-card-tech {
+  color: var(--mutedText);
+}
+.portfolio .work-tools { color: var(--mutedText) !important; }
+.portfolio .work-box, .portfolio .work-flex .featured-project,
+.portfolio .console > div, .portfolio .stats article, .portfolio .brief,
+.profile-details .profile-grid article, .profile-details .certificate-card,
+.profile-details .experience-record, .myworks-page .myworks-card {
+  background: var(--surfaceColor);
+  border: 1px solid var(--borderColor);
+  color: var(--primaryText);
+}
+.portfolio .console .terminal, .portfolio .work-image img, .portfolio .work-image-in,
+.profile-details .certificate-preview {
+  background: var(--backgroundColor);
+  border-color: var(--borderColor);
+}
+.portfolio .work-card-category, .portfolio .work-card-number,
+.profile-details .certificate-meta, .profile-details .profile-grid small,
+.profile-details .profile-grid strong, .myworks-page .myworks-card-number,
+.myworks-page .myworks-card-category { color: var(--accentText); }
+.portfolio .work-info h5, .portfolio .see-all-works h3,
+.myworks-page .myworks-card-info h3, .myworks-page .myworks-header h1,
+.portfolio .work-title h4 { color: var(--primaryText); }
+.portfolio .topbar button, .portfolio .studio button, .portfolio .studio .pill,
+.portfolio .brief button, .portfolio .brief .pill,
+.portfolio .project-actions a, .portfolio .project-actions button,
+.profile-details .certificate-filter, .profile-details .certificate-details-toggle,
+.profile-details .experience-letter-link, .portfolio .desk span {
+  background: var(--surfaceColor);
+  border: 1px solid var(--accentColor);
+  color: var(--accentText);
+}
+.portfolio .pill.lilac, .portfolio .switches [aria-pressed=true],
+.portfolio .console .mint, .portfolio .project-actions button,
+.portfolio .see-all-btn, .profile-details .certificate-filter.active,
+.myworks-page .back-button:hover {
+  background: var(--accentColor);
+  border-color: var(--accentColor);
+  color: var(--backgroundColor);
+  font-weight: 650;
+}
+.portfolio .studio input, .portfolio .studio select {
+  background: var(--backgroundColor); color: var(--primaryText); border-color: var(--borderColor);
+}
+.portfolio .terminal .row { border-color: var(--borderColor); }
+.portfolio .terminal b, .portfolio .terminal h3, .portfolio .stats strong, .portfolio .ok { color: var(--cyanColor); }
+.portfolio .meter { background: var(--borderColor); }
+.portfolio .meter i { background: var(--cyanColor); }
+.portfolio .runs span { background: #22D3EE12; border: 1px solid #22D3EE35; }
+.profile-details .profile-tags span, .profile-details .experience-record-skills span {
+  background: #8B5CF614; color: var(--accentText); border: 1px solid #8B5CF650;
+}
+.profile-details .certificate-open, .profile-details .certificate-body .certificate-detail,
+.profile-details .experience-record-label, .profile-details .experience-record-company {
+  color: var(--accentText); border-color: var(--borderColor);
+}
+.profile-details .certificate-preview-overlay { background: var(--backgroundColor); color: var(--primaryText); }
+.profile-details .certificate-card:hover, .myworks-page .myworks-card:hover,
+.portfolio :is(button,.pill):hover, .portfolio .project-actions :is(a,button):hover {
+  border-color: var(--accentColor);
+  box-shadow: 0 8px 28px #8B5CF625;
+}
+.profile-details .experience-letter-link:hover, .profile-details .experience-letter-link:focus-visible {
+  background: #8B5CF620; color: var(--primaryText);
+}
+.portfolio .techstack-video-container::before { background: linear-gradient(to bottom,var(--backgroundColor),transparent); }
+.portfolio .techstack-video-container::after { background: linear-gradient(to top,var(--backgroundColor),transparent); }
+.portfolio .techstack-overlay { background: #0B0A1480; }
+.portfolio .techstack-content h2 { background-image: linear-gradient(180deg,var(--primaryText),var(--accentColor)); }
+.portfolio .techstack-item { background: #161426E0; border-color: var(--borderColor); }
+.portfolio .techstack-item:hover { background: #8B5CF620; border-color: var(--accentColor); box-shadow: 0 8px 30px #8B5CF640; }
+.portfolio .techstack-item span { color: var(--mutedText); }
+.portfolio .techstack-item:hover span { color: var(--primaryText); }
+.myworks-page .back-button { border-color: var(--accentColor); color: var(--accentText); }
+.myworks-page .myworks-card-number { background: var(--backgroundColor); }
+.portfolio .brief::backdrop { background: #0B0A14D9; }
+.portfolio .studio a[href^="mailto:"], .portfolio .studio a[href^="tel:"] { color: var(--accentText); }
+:where(.portfolio,.myworks-page) :is(a,button,input,select):focus-visible {
+  outline: 2px solid var(--cyanColor); outline-offset: 4px;
+}
