@@ -117,3 +117,82 @@ html, body, #root, .main-body, .myworks-page { background: var(--backgroundColor
 :where(.portfolio,.myworks-page) :is(a,button,input,select):focus-visible {
   outline: 2px solid var(--cyanColor); outline-offset: 4px;
 }
+
+/* Full-page colour rhythm: four visible backgrounds, not a single black canvas. */
+:root {
+  --midnightBackdrop: #0B0A14;
+  --indigoBackdrop: #161426;
+  --violetBackdrop: #2D1B55;
+  --cyanBackdrop: #123747;
+}
+.portfolio {
+  background: linear-gradient(180deg,
+    var(--midnightBackdrop) 0%,
+    var(--violetBackdrop) 11%,
+    var(--cyanBackdrop) 24%,
+    var(--indigoBackdrop) 36%,
+    var(--violetBackdrop) 49%,
+    var(--cyanBackdrop) 63%,
+    var(--indigoBackdrop) 74%,
+    var(--violetBackdrop) 86%,
+    var(--cyanBackdrop) 100%);
+}
+.portfolio .topbar {
+  background: #161426F2;
+  border-bottom-color: #8B5CF64D;
+  backdrop-filter: blur(12px);
+}
+.portfolio :is(.studio,.work-section,.profile-details) {
+  position: relative;
+  isolation: isolate;
+}
+/* Full-bleed gradients stay behind existing content and blend between sections. */
+.portfolio :is(.studio,.work-section,.profile-details)::before {
+  content: "";
+  position: absolute;
+  inset: 0 auto 0 50%;
+  width: 100vw;
+  transform: translateX(-50%);
+  pointer-events: none;
+  z-index: -1;
+  background: var(--section-wash, none);
+}
+.portfolio .studio.hero {
+  --section-wash: radial-gradient(ellipse 85% 100% at 8% 40%, #8B5CF640, transparent 72%),
+    radial-gradient(ellipse 65% 100% at 96% 45%, #22D3EE30, transparent 72%),
+    linear-gradient(125deg, var(--violetBackdrop), var(--indigoBackdrop) 50%, var(--cyanBackdrop));
+}
+.portfolio .studio.story:not(.end) {
+  --section-wash: radial-gradient(ellipse at 15% 50%, #22D3EE22, transparent 66%),
+    linear-gradient(180deg, transparent 0%, var(--cyanBackdrop) 20%, var(--cyanBackdrop) 80%, transparent 100%);
+}
+.portfolio #lab {
+  --section-wash: radial-gradient(ellipse at 83% 45%, #22D3EE26, transparent 67%),
+    linear-gradient(180deg, transparent, var(--indigoBackdrop) 15%, var(--cyanBackdrop) 75%, transparent);
+}
+.portfolio .work-section {
+  --section-wash: radial-gradient(ellipse at 15% 35%, #8B5CF640, transparent 70%),
+    linear-gradient(180deg, transparent 0%, var(--violetBackdrop) 12%, var(--violetBackdrop) 88%, transparent 100%);
+}
+.portfolio .studio.evidence {
+  --section-wash: radial-gradient(ellipse at 85% 50%, #22D3EE2C, transparent 65%),
+    linear-gradient(180deg, transparent, var(--cyanBackdrop) 25%, var(--cyanBackdrop) 75%, transparent);
+}
+.portfolio .techstack-new { background: var(--indigoBackdrop); }
+.portfolio .techstack-overlay { background: linear-gradient(120deg, #2D1B55B3, #12374799); }
+.portfolio .techstack-video-container::before { background: linear-gradient(to bottom, var(--cyanBackdrop), transparent); }
+.portfolio .techstack-video-container::after { background: linear-gradient(to top, var(--violetBackdrop), transparent); }
+.portfolio .profile-details {
+  --section-wash: radial-gradient(ellipse at 12% 26%, #8B5CF62E, transparent 65%),
+    radial-gradient(ellipse at 90% 72%, #22D3EE22, transparent 58%),
+    linear-gradient(180deg, var(--violetBackdrop), var(--indigoBackdrop) 60%, var(--cyanBackdrop));
+}
+.portfolio .studio.story.end {
+  --section-wash: radial-gradient(ellipse at 15% 45%, #22D3EE30, transparent 70%),
+    linear-gradient(145deg, var(--cyanBackdrop), var(--indigoBackdrop) 70%, var(--violetBackdrop));
+}
+.myworks-page {
+  background: radial-gradient(ellipse at 0% 0%, #8B5CF640, transparent 55%),
+    radial-gradient(ellipse at 100% 75%, #22D3EE25, transparent 50%),
+    linear-gradient(145deg,var(--violetBackdrop),var(--indigoBackdrop) 55%,var(--cyanBackdrop));
+}
