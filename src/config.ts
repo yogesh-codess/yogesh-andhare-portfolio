@@ -53,6 +53,75 @@ export const config = {
   ],
   "certifications": [
     {
+      "title": "Machine Learning with Python – Level 1",
+      "issuer": "IBM · Credly",
+      "date": "27 Dec 2025",
+      "detail": "Digital badge earned",
+      "category": "Data & Analytics",
+      "description": "Demonstrated knowledge of supervised and unsupervised learning, machine learning model applications, model building and evaluation.",
+      "tags": [
+        "Python",
+        "Machine Learning",
+        "Model Evaluation"
+      ],
+      "evidenceNote": "Badge earned; public verification link not published."
+    },
+    {
+      "title": "Data Science Job Simulation",
+      "issuer": "British Airways · Forage",
+      "date": "11 Dec 2026",
+      "detail": "Virtual job simulation completed",
+      "category": "Data & Analytics",
+      "description": "Completed the British Airways data science simulation, including lounge eligibility analysis and customer buying behaviour prediction.",
+      "tags": [
+        "Data Analysis",
+        "Predictive Modeling",
+        "Business Insights"
+      ],
+      "evidenceNote": "Completion confirmed; certificate file not published."
+    },
+    {
+      "title": "Data Science Internship Completion",
+      "issuer": "Cognifyz Technologies",
+      "date": "08 Mar 2026",
+      "detail": "Internship completion certificate",
+      "category": "Data & Analytics",
+      "description": "Completed the Data Science internship at Cognifyz Technologies from February to March 2026.",
+      "tags": [
+        "Python",
+        "SQL",
+        "Data Analysis",
+        "Power BI"
+      ],
+      "file": "certificates/cognifyz-internship-completion.pdf"
+    },
+    {
+      "title": "Fundamentals of Machine Learning and Artificial Intelligence",
+      "issuer": "AWS · Coursera",
+      "date": "28 Dec 2025",
+      "detail": "Course completion",
+      "category": "Data & Analytics",
+      "description": "Completed the fundamentals course introducing machine learning and artificial intelligence.",
+      "tags": [
+        "Machine Learning",
+        "Artificial Intelligence"
+      ],
+      "evidenceNote": "Course completed; certificate issuance not confirmed."
+    },
+    {
+      "title": "Getting Started with Microsoft Excel",
+      "issuer": "Coursera",
+      "date": "27 Dec 2025",
+      "detail": "Certificate of completion",
+      "category": "Data & Analytics",
+      "description": "Completed the introductory Microsoft Excel course and received confirmation that the course certificate was issued.",
+      "tags": [
+        "Microsoft Excel",
+        "Spreadsheets"
+      ],
+      "evidenceNote": "Certificate issued; public copy not yet published."
+    },
+    {
       "title": "Advanced SQL: Programming Constructs & Stored Functions",
       "issuer": "upGrad",
       "date": "16 Dec 2026",
