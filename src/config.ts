@@ -238,7 +238,7 @@ export const config = {
     "description": "Extended an M.Sc. group project with node-isolated model evaluation, a FastAPI prediction service, and an interactive dashboard for supplied server risk labels.",
     "image": import.meta.env.BASE_URL + "images/evidence/cloud-risk.png",
     "imageLabel": "Dataset distribution · academic research report",
-    "link": "https://github.com/yogesh-codess/cloud-failure-risk-classification",
+    "link": "https://yogesh-codess.github.io/yogesh-andhare-portfolio/demos/cloud-risk/",
     "repository": "https://github.com/yogesh-codess/cloud-failure-risk-classification"
 }
 ],
