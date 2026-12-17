@@ -34,6 +34,7 @@ const MyWorks = () => {
             </>
           );
 
+          if (!project.link) return <article className="myworks-card" key={project.id}>{cardContent}<div className="myworks-card-info"><small>Case study available on homepage · public source not verified</small></div></article>;
           if (isInternalLink) {
             return (
               <Link

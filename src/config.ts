@@ -210,15 +210,15 @@ export const config = {
   },
   {
     "id": 3,
-    "title": "Cartoon Network Analytics Dashboard",
-    "category": "Business Intelligence",
-    "technologies": "Power BI, DAX, Data Modeling",
-    "description": "Built two dashboard pages comparing show budgets, revenue, profit, genre and era.",
-    "image": import.meta.env.BASE_URL + "images/evidence/cartoon.png",
-    "imageLabel": "Actual Power BI dashboard screenshot",
-    "link": "https://github.com/yogesh-codess/Cartoon-Network-Analytics-Dashboard-Power-BI-",
-    "repository": "https://github.com/yogesh-codess/Cartoon-Network-Analytics-Dashboard-Power-BI-"
-  },
+    "title": "Zomato Restaurant Analytics",
+    "category": "Exploratory Data Analytics",
+    "technologies": "SQL, Python, Tableau, Pandas",
+    "description": "Analyzed restaurant ratings, pricing and cuisine patterns; cleaned and queried 10,000+ records and built visual reports.",
+    "image": import.meta.env.BASE_URL + "images/projects/project-2.svg",
+    "imageLabel": "Concept illustration · résumé-documented project",
+    "link": "",
+    "repository": ""
+},
   {
     "id": 4,
     "title": "Book Recommendation System",
@@ -232,15 +232,15 @@ export const config = {
   },
   {
     "id": 5,
-    "title": "Study Hours & Score Prediction",
-    "category": "Machine Learning",
-    "technologies": "Python, Linear Regression, scikit-learn",
-    "description": "Compared linear regression to a mean baseline using leave-one-out cross-validation on a small educational dataset.",
-    "image": import.meta.env.BASE_URL + "images/evidence/regression.png",
-    "imageLabel": "Original exploratory plot · historical notebook",
-    "link": "https://github.com/yogesh-codess/prediction-supervised-ml-",
-    "repository": "https://github.com/yogesh-codess/prediction-supervised-ml-"
-  }
+    "title": "Cloud Computing Server Failure-Risk Classification",
+    "category": "Machine Learning · Academic group project",
+    "technologies": "Python, Pandas, scikit-learn, Matplotlib",
+    "description": "Compared three classifiers on 25,000 server-performance records to classify supplied low, medium and high risk labels as part of an M.Sc. group research project.",
+    "image": import.meta.env.BASE_URL + "images/evidence/cloud-risk.png",
+    "imageLabel": "Dataset distribution · academic research report",
+    "link": "",
+    "repository": ""
+}
 ],
   "contact": {
     "email": "yogeshandhare51@gmail.com",
