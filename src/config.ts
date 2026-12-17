@@ -29,19 +29,6 @@ export const config = {
         "Tableau",
         "Power BI"
       ]
-    },
-    {
-      "position": "Data Science Intern",
-      "company": "Thiranex",
-      "period": "Jul 2026 – Aug 2026",
-      "location": "India",
-      "description": "Worked on practical data science projects under industry mentorship, applying Python and data analysis techniques and gaining hands-on experience with project workflows.",
-      "responsibilities": [],
-      "technologies": [
-        "Python",
-        "Data Analysis",
-        "Machine Learning"
-      ]
     }
   ],
   "education": [

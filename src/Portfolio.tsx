@@ -61,7 +61,7 @@ export default function Portfolio(){
  </section>
  <section className="studio story" id="about"><div><div className="tag">01 / EXPERIENCE</div><h2>Working with <em>data.</em></h2><h3>Data Science Intern · Cognifyz Technologies</h3>
  <p>{config.about.description}</p><p>February – March 2026</p><p>{config.experiences[0].description}</p>
- <p>{config.experiences[1].company} · {config.experiences[1].period}. {config.experiences[1].description}</p></div><Motion name="walk"/></section>
+ </div><Motion name="walk"/></section>
  <Lab/><Work/><Evidence/><Tech/><Profile/>
  <section className="studio story end" id="contact"><div><div className="tag">CONTACT / PUNE</div><h2>Get in <em>touch.</em></h2><a href={'mailto:'+mail}>{mail}</a><p><a href={'tel:'+config.contact.phone.replace(/\s/g,'')}>{config.contact.phone}</a></p><div className="actions">{cv}<a className="pill" href={config.contact.github}>GitHub ↗</a><a className="pill" href={config.contact.linkedin}>LinkedIn ↗</a></div></div><Motion name="robot"/></section>
  </main>
