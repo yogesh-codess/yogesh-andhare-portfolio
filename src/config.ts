@@ -53,6 +53,33 @@ export const config = {
   ],
   "certifications": [
     {
+      "title": "Advanced SQL: Programming Constructs & Stored Functions",
+      "issuer": "upGrad",
+      "date": "16 Dec 2026",
+      "detail": "Certificate of completion",
+      "category": "Data & Analytics",
+      "description": "Completed the course on advanced SQL programming constructs and stored functions.",
+      "tags": [
+        "SQL",
+        "Programming Constructs",
+        "Stored Functions"
+      ],
+      "file": "certificates/upgrad-advanced-sql.png"
+    },
+    {
+      "title": "Extra Mile Certificate – Data Scientist",
+      "issuer": "Remasto",
+      "date": "01 Jul 2026",
+      "detail": "Interview preparation · Advanced Professional",
+      "category": "Career Preparation",
+      "description": "Recognizes interview preparation for the Data Scientist role at the stated mastery level.",
+      "tags": [
+        "Data Science",
+        "Interview Preparation"
+      ],
+      "file": "certificates/remasto-extra-mile.webp"
+    },
+    {
       "title": "Data Analyst Program",
       "issuer": "QSpiders",
       "date": "",
