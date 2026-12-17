@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { config } from "../config";
 import "./styles/ProfileDetails.css";
-const categories = ["All", "Data & Analytics", "Machine Learning", "Career Preparation", "IT & Vocational", "Competitions & Awards"];
+const categories = ["All", "Data & Analytics", "Career Preparation", "IT & Vocational", "Competitions & Awards"];
 export default function ProfileDetails(){
  const [category,setCategory]=useState("All");
  const [expanded,setExpanded]=useState<string[]>([]);

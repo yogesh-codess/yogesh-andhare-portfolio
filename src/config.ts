@@ -83,28 +83,15 @@ export const config = {
       "title": "Data Analyst Program",
       "issuer": "QSpiders",
       "date": "",
-      "detail": "6-month training",
+      "detail": "6-month offline classroom training",
       "category": "Data & Analytics",
-      "description": "SQL, Tableau, Power BI, Python and Advanced Excel.",
+      "description": "Completed a six-month in-person Data Analyst program at QSpiders, covering SQL, Python for data analysis, Advanced Excel, Tableau and Power BI. Training focused on data cleaning, query writing, exploratory analysis, reporting and interactive dashboard development.",
       "tags": [
         "SQL",
         "Python",
         "Power BI",
         "Tableau",
         "Excel"
-      ]
-    },
-    {
-      "title": "Machine Learning Certification",
-      "issuer": "",
-      "date": "",
-      "detail": "Training listed on résumé",
-      "category": "Machine Learning",
-      "description": "Supervised learning, model evaluation and hyperparameter tuning.",
-      "tags": [
-        "Regression",
-        "Classification",
-        "Model Evaluation"
       ]
     },
     {
