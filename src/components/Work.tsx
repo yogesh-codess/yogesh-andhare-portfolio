@@ -24,9 +24,7 @@ const Work = () => {
     <div className="work-section" id="work">
       <div className="work-container section-container">
         <div className="work-heading">
-          <h2>
-            My <span>Work</span>
-          </h2>
+          <div className="tag">SELECTED PROJECTS</div><h2>Data, turned into <span>impact.</span></h2>
           <p>Data analytics, predictive modeling and recommendation systems.</p>
         </div>
 
@@ -34,7 +32,7 @@ const Work = () => {
           {config.projects.slice(0, 5).map((project, index) => (
             <div className={index === 0 ? "work-box featured-project" : "work-box"} key={project.id}>
               <div className="work-card-top">
-                <div className="work-card-number">0{index + 1}</div>
+                {index === 0 && <span className="featured-label">Featured project</span>}
                 <div className="work-card-category">{project.category}</div>
               </div>
 
@@ -49,22 +47,17 @@ const Work = () => {
                   </div>
                 </div>
                 {index === 0 && <div className="runs"><span>Funnel analysis</span><span>RFM segmentation</span></div>}
-                <h5>Tools & features</h5>
-                <p className="work-tools">{project.technologies}</p>
-                {index === 0 && <div ref={actions} className="project-actions">
-                  <a href={project.link} target="_blank" rel="noopener noreferrer">View on GitHub ↗</a>
-                  <button type="button" onClick={() => window.dispatchEvent(new Event("zoro:project"))}>Ask ZORO about this project</button>
-                </div>}
+                <div className="project-tags">{project.technologies.split(", ").map(tool=><span key={tool}>{tool}</span>)}</div>
+                <div ref={index===0?actions:undefined} className="project-actions"><a href={project.link} target="_blank" rel="noopener noreferrer">{project.link.includes("streamlit")?"Live demo ↗":"View project ↗"}</a>{index===0&&<button type="button" onClick={() => window.dispatchEvent(new Event("zoro:project"))}>Ask ZORO</button>}</div>
               </div>
             </div>
           ))}
 
           <div className="work-box work-box-cta">
             <div className="see-all-works">
-              <h3>Want to see more?</h3>
-              <p>Explore all of my projects and portfolio work in one place.</p>
+              <h3>Explore the full project collection.</h3>
               <Link to="/myworks" className="see-all-btn" data-cursor="disable">
-                See All Works →
+                All projects ↗
               </Link>
             </div>
           </div>
