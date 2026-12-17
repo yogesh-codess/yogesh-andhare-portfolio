@@ -108,20 +108,6 @@ export const config = {
       ]
     },
     {
-      "title": "Maharashtra State Certificate in Information Technology (MS-CIT)",
-      "issuer": "MSBTE & MKCL",
-      "date": "22 Sep 2021",
-      "detail": "Course completion · 66%",
-      "category": "IT & Vocational",
-      "description": "Passed the MS-CIT examination for foundational information technology skills.",
-      "tags": [
-        "Information Technology",
-        "Computer Literacy"
-      ],
-      "file": "certificates/ms-cit.webp",
-      "publicCopy": "Cropped scan · identifiers redacted"
-    },
-    {
       "title": "Technovation 2023",
       "issuer": "Prof. Ramkrishna More College",
       "date": "15–16 Mar 2023",
