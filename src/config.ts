@@ -234,12 +234,12 @@ export const config = {
     "id": 5,
     "title": "Cloud Computing Server Failure-Risk Classification",
     "category": "Machine Learning · Academic group project",
-    "technologies": "Python, Pandas, scikit-learn, Matplotlib",
-    "description": "Compared three classifiers on 25,000 server-performance records to classify supplied low, medium and high risk labels as part of an M.Sc. group research project.",
+    "technologies": "Python, Pandas, scikit-learn, FastAPI",
+    "description": "Extended an M.Sc. group project with node-isolated model evaluation, a FastAPI prediction service, and an interactive dashboard for supplied server risk labels.",
     "image": import.meta.env.BASE_URL + "images/evidence/cloud-risk.png",
     "imageLabel": "Dataset distribution · academic research report",
-    "link": "",
-    "repository": ""
+    "link": "https://github.com/yogesh-codess/cloud-failure-risk-classification",
+    "repository": "https://github.com/yogesh-codess/cloud-failure-risk-classification"
 }
 ],
   "contact": {
