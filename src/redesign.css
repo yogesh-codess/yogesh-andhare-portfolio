@@ -169,3 +169,50 @@
  .portfolio .studio.end video{max-height:240px}
 }
 @media(prefers-reduced-motion:reduce){.portfolio .work-box:hover{transform:none}.portfolio .work-image a:hover img{transform:none}}
+
+/* Evidence-first case studies and credential search */
+.portfolio .hero-visual{background:radial-gradient(ellipse at 70% 15%,#54347e,#211b37 66%);box-shadow:0 28px 80px #08071480,0 0 60px #8b5cf615}
+.portfolio .hero-visual .desk{background:radial-gradient(ellipse at 50% 58%,#513c77,#131125 72%)}
+.portfolio .hero-visual video{filter:brightness(1.1) contrast(1.04)}
+.portfolio .work-image-in{background:#171429}
+.portfolio .work-image img{aspect-ratio:16/10;object-fit:contain;background:#171429}
+.portfolio .work-flex .featured-project{align-items:start}
+.portfolio .case-details{border:1px solid #FFFFFF24;border-radius:11px;background:#FFFFFF06;margin:6px 0 2px;overflow:hidden}
+.portfolio .case-details summary{display:flex;list-style:none;align-items:center;justify-content:space-between;gap:8px;cursor:pointer;padding:12px 15px;font-size:14px;font-weight:600;color:#E8DBFF}
+.portfolio .case-details summary::-webkit-details-marker{display:none}
+.portfolio .case-details summary span{color:#22D3EE;font-size:20px;line-height:1;transition:transform .2s}
+.portfolio .case-details[open] summary span{transform:rotate(45deg)}
+.portfolio .case-content{padding:0 15px 15px;display:grid;gap:8px}
+.portfolio .case-content h5{font-size:11px;color:#C4B5FD;letter-spacing:.07em;margin:8px 0 0}
+.portfolio .case-content p{font-size:13px;line-height:1.6}
+.portfolio .case-content small{font-size:12px;color:#B9B4CF;line-height:1.5}
+.portfolio .case-content a{color:#67E8F9;font-size:13px;font-weight:600;margin-top:5px}
+.portfolio .project-actions .live-project{border-color:#22D3EE66;color:#67E8F9;background:#22D3EE15}
+.portfolio .evidence-panel{padding:clamp(18px,4vw,42px);background:linear-gradient(145deg,#302445,#171729);border:1px solid #8B5CF64D;border-radius:22px;margin-top:22px}
+.portfolio .evidence-metrics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;border-bottom:1px solid #FFFFFF19;padding-bottom:25px;margin-bottom:25px}
+.portfolio .evidence-metrics div{display:flex;flex-direction:column;gap:4px}
+.portfolio .evidence-metrics strong{font-weight:650;font-size:clamp(26px,4.4vw,56px);color:#67E8F9;letter-spacing:-.05em}
+.portfolio .evidence-metrics span{font-size:13px;color:#C3BDD5}
+.portfolio .funnel-plot{display:grid;gap:18px}
+.portfolio .funnel-row{display:grid;grid-template-columns:120px minmax(0,1fr) 64px;align-items:center;gap:14px}
+.portfolio .funnel-row span{font-size:14px;color:#E6DFF6}
+.portfolio .funnel-row strong{text-align:right;font-variant-numeric:tabular-nums}
+.portfolio .funnel-track{height:24px;background:#FFFFFF0B;border-radius:6px;overflow:hidden}
+.portfolio .funnel-track>div{height:100%;background:linear-gradient(90deg,#8B5CF6,#22D3EE);border-radius:6px;animation:funnel-grow .6s ease-out both;transform-origin:left}
+@keyframes funnel-grow{from{transform:scaleX(0)}}
+.portfolio .cohort-scroll{overflow-x:auto}
+.portfolio .cohort-table{border-collapse:separate;border-spacing:4px;width:100%;min-width:400px;font-variant-numeric:tabular-nums}
+.portfolio .cohort-table caption{text-align:left;color:#E3DCF4;margin-bottom:12px;font-size:14px}
+.portfolio .cohort-table td,.portfolio .cohort-table th{padding:12px 9px;text-align:center;border-radius:6px;font-size:13px}
+.portfolio .cohort-table th{color:#C4B5FD}
+.portfolio .rfm-chart{display:block;max-width:min(100%,850px);margin:auto;border-radius:12px}
+.portfolio .credential-search{display:flex;flex-direction:column;gap:7px;max-width:460px;font-size:13px;color:#C4B5FD;margin:0 0 20px}
+.portfolio .credential-search input{font:inherit;background:#25203C;color:#F8FAFC;border:1px solid #8B5CF65C;border-radius:9px;padding:13px 15px}
+.portfolio .credential-group>h3{font-size:18px;font-weight:600;color:#E8DFF9;margin:32px 0 16px}
+.portfolio .profile-grid article{transition:transform .25s,border-color .25s}
+.portfolio .profile-grid article:hover{transform:translateY(-3px);border-color:#8B5CF680}
+.portfolio .timeline-entry{position:relative;border-left:2px solid #22D3EE;margin-left:13px}
+.portfolio .timeline-entry::before{content:"";position:absolute;left:-7px;top:26px;width:12px;height:12px;border-radius:50%;background:#22D3EE;box-shadow:0 0 16px #22D3EE60}
+@media(max-width:760px){.portfolio .evidence-metrics{gap:8px}.portfolio .evidence-metrics span{font-size:11px}.portfolio .funnel-row{grid-template-columns:88px minmax(0,1fr) 44px;gap:7px}.portfolio .funnel-row span,.portfolio .funnel-row strong{font-size:12px}.portfolio .funnel-track{height:18px}.portfolio .evidence-panel .actions{flex-direction:column;align-items:stretch}.portfolio .evidence-panel .pill{text-align:center}}
+@media(max-width:390px){.portfolio .brand>span:not(.monogram){font-size:10px}.portfolio .hero h1{font-size:50px}.portfolio .evidence-metrics strong{font-size:24px}}
+@media(prefers-reduced-motion:reduce){.portfolio .profile-grid article:hover{transform:none}.portfolio .funnel-track>div{animation:none}}

@@ -2,6 +2,7 @@ import "./styles/Work.css";
 import { useEffect, useRef } from "react";
 import WorkImage from "./WorkImage";
 import { config } from "../config";
+import { cases } from "../projectCases";
 import { Link } from "react-router-dom";
 
 
@@ -29,7 +30,7 @@ const Work = () => {
         </div>
 
         <div className="work-flex">
-          {config.projects.slice(0, 5).map((project, index) => (
+          {config.projects.map((project, index) => (
             <div className={index === 0 ? "work-box featured-project" : "work-box"} key={project.id}>
               <div className="work-card-top">
                 {index === 0 && <span className="featured-label">Featured project</span>}
@@ -47,8 +48,8 @@ const Work = () => {
                   </div>
                 </div>
                 {index === 0 && <div className="runs"><span>Funnel analysis</span><span>RFM segmentation</span></div>}
-                <div className="project-tags">{project.technologies.split(", ").map(tool=><span key={tool}>{tool}</span>)}</div>
-                <div ref={index===0?actions:undefined} className="project-actions"><a href={project.link} target="_blank" rel="noopener noreferrer">{project.link.includes("streamlit")?"Live demo ↗":"View project ↗"}</a>{index===0&&<button type="button" onClick={() => window.dispatchEvent(new Event("zoro:project"))}>Ask ZORO</button>}</div>
+                <details className="case-details"><summary>Explore case study <span>+</span></summary><div className="case-content"><h5>Question</h5><p>{cases[index].question}</p><h5>Approach</h5><p>{cases[index].approach}</p><h5>Findings</h5><p>{cases[index].outcome}</p><small>{cases[index].evidence}</small><a href={cases[index].url} target="_blank" rel="noreferrer">Inspect source evidence ↗</a></div></details><div className="project-tags">{project.technologies.split(", ").map(tool=><span key={tool}>{tool}</span>)}</div>
+                <div ref={index===0?actions:undefined} className="project-actions"><a href={project.link} target="_blank" rel="noopener noreferrer">{project.link.includes("streamlit")?"Live demo ↗":"View project ↗"}</a>{index===0&&<a className="live-project" href={import.meta.env.BASE_URL+"projects/commerce-dashboard.html"} target="_blank" rel="noreferrer">Interactive dashboard ↗</a>}{project.link!==project.repository&&<a href={project.repository} target="_blank" rel="noreferrer">Source code ↗</a>}{index===0&&<button type="button" onClick={() => window.dispatchEvent(new Event("zoro:project"))}>Ask ZORO</button>}</div>
               </div>
             </div>
           ))}

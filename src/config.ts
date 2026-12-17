@@ -175,57 +175,73 @@ export const config = {
     ]
   },
   "projects": [
-    {
-      "id": 0,
-      "title": "E-commerce Funnel, Retention & RFM Analysis",
-      "category": "Business Analytics",
-      "technologies": "SQL, Python, Matplotlib, Power BI",
-      "description": "Analyzed conversion funnels, customer retention and RFM segments to understand purchasing behavior and support business decisions.",
-      "image": import.meta.env.BASE_URL + "images/projects/project-0.svg",
-      "imageLabel": "Concept illustration",
-      "link": "https://github.com/yogesh-codess/ecommerce-funnel-rfm-analysis"
-    },
-    {
-      "id": 1,
-      "title": "Customer Churn Analysis & Prediction",
-      "category": "Machine Learning",
-      "technologies": "Python, Pandas, scikit-learn, Matplotlib",
-      "description": "Explored customer behavior and built classification models to identify potential churn and support retention decisions.",
-      "image": import.meta.env.BASE_URL + "images/projects/project-1.svg",
-      "imageLabel": "Concept illustration",
-      "link": "https://github.com/yogesh-codess/Customer-Churn-Analysis-Prediction"
-    },
-    {
-      "id": 2,
-      "title": "Zomato Data & Tableau Analytics",
-      "category": "Data Visualization",
-      "technologies": "SQL, Python, Tableau",
-      "description": "Cleaned and analyzed 10,000+ restaurant records and created visual reports to explore ratings, pricing and business trends.",
-      "image": import.meta.env.BASE_URL + "images/projects/project-2.svg",
-      "imageLabel": "Concept illustration",
-      "link": "https://github.com/yogesh-codess/zomato-exploratory-data-analysis"
-    },
-    {
-      "id": 3,
-      "title": "Heart Disease Prediction Pipeline",
-      "category": "Predictive Modeling",
-      "technologies": "Python, scikit-learn, Logistic Regression, KNN",
-      "description": "Built a machine learning pipeline for health risk classification, including preprocessing, model evaluation and feature analysis.",
-      "image": import.meta.env.BASE_URL + "images/projects/project-3.svg",
-      "imageLabel": "Concept illustration",
-      "link": "https://github.com/yogesh-codess/Heart-failure---EDA-Project"
-    },
-    {
-      "id": 4,
-      "title": "AI Book Recommendation Engine",
-      "category": "Recommendation System",
-      "technologies": "Python, Cosine Similarity, Streamlit",
-      "description": "Built a collaborative filtering recommendation system using 5,000+ interactions and deployed an interactive Streamlit app.",
-      "image": import.meta.env.BASE_URL + "images/projects/project-4.svg",
-      "imageLabel": "Concept illustration",
-      "link": "https://book-recommendation-system-gbcmc2tyrv6elupwytv2f9.streamlit.app/"
-    }
-  ],
+  {
+    "id": 0,
+    "title": "E-commerce Funnel, Retention & RFM Analysis",
+    "category": "Business Analytics",
+    "technologies": "SQL, Python, Matplotlib, Power BI",
+    "description": "Analyzed shopper journeys, cohort retention and customer value through SQL, Python and an interactive dashboard.",
+    "image": import.meta.env.BASE_URL + "images/evidence/funnel.png",
+    "imageLabel": "Actual project output · conversion funnel",
+    "link": "https://github.com/yogesh-codess/ecommerce-funnel-rfm-analysis",
+    "repository": "https://github.com/yogesh-codess/ecommerce-funnel-rfm-analysis"
+  },
+  {
+    "id": 1,
+    "title": "Customer Churn Analysis & Prediction",
+    "category": "Machine Learning",
+    "technologies": "Python, Pandas, scikit-learn, FastAPI, Streamlit",
+    "description": "Evaluated a telecom churn classifier with training-only cross-validation, API inference and automated tests.",
+    "image": import.meta.env.BASE_URL + "images/evidence/churn-metrics.png",
+    "imageLabel": "Verified holdout metrics · project CI results",
+    "link": "https://github.com/yogesh-codess/Customer-Churn-Analysis-Prediction",
+    "repository": "https://github.com/yogesh-codess/Customer-Churn-Analysis-Prediction"
+  },
+  {
+    "id": 2,
+    "title": "Superstore Sales Dashboard",
+    "category": "Business Intelligence",
+    "technologies": "Power BI, DAX, Data Modeling",
+    "description": "Designed a retail dashboard to investigate regional sales, profitability and year-over-year trends.",
+    "image": import.meta.env.BASE_URL + "images/evidence/superstore.png",
+    "imageLabel": "Actual Power BI dashboard screenshot",
+    "link": "https://github.com/yogesh-codess/superstore-sales-dashboard",
+    "repository": "https://github.com/yogesh-codess/superstore-sales-dashboard"
+  },
+  {
+    "id": 3,
+    "title": "Cartoon Network Analytics Dashboard",
+    "category": "Business Intelligence",
+    "technologies": "Power BI, DAX, Data Modeling",
+    "description": "Built two dashboard pages comparing show budgets, revenue, profit, genre and era.",
+    "image": import.meta.env.BASE_URL + "images/evidence/cartoon.png",
+    "imageLabel": "Actual Power BI dashboard screenshot",
+    "link": "https://github.com/yogesh-codess/Cartoon-Network-Analytics-Dashboard-Power-BI-",
+    "repository": "https://github.com/yogesh-codess/Cartoon-Network-Analytics-Dashboard-Power-BI-"
+  },
+  {
+    "id": 4,
+    "title": "Book Recommendation System",
+    "category": "Recommendation System",
+    "technologies": "Python, TruncatedSVD, Streamlit",
+    "description": "Built a collaborative-filtering recommendation workflow with a Streamlit interface and reproducible training.",
+    "image": import.meta.env.BASE_URL + "images/evidence/book.png",
+    "imageLabel": "Actual Streamlit application screenshot",
+    "link": "https://book-recommendation-system-gbcmc2tyrv6elupwytv2f9.streamlit.app/",
+    "repository": "https://github.com/yogesh-codess/Book-Recommendation-System"
+  },
+  {
+    "id": 5,
+    "title": "Study Hours & Score Prediction",
+    "category": "Machine Learning",
+    "technologies": "Python, Linear Regression, scikit-learn",
+    "description": "Compared linear regression to a mean baseline using leave-one-out cross-validation on a small educational dataset.",
+    "image": import.meta.env.BASE_URL + "images/evidence/regression.png",
+    "imageLabel": "Original exploratory plot · historical notebook",
+    "link": "https://github.com/yogesh-codess/prediction-supervised-ml-",
+    "repository": "https://github.com/yogesh-codess/prediction-supervised-ml-"
+  }
+],
   "contact": {
     "email": "yogeshandhare51@gmail.com",
     "phone": "+91 90229 94891",
